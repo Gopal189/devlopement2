@@ -1,0 +1,165 @@
+/*LEVEL ONE CSS*/
+/* h1 {
+    color : black;
+}
+h2{
+    color :  orange;
+}
+h3{
+    color : pink;
+}
+p{
+    color : black;
+}
+button{
+    color : white;
+    background-color : rgb(255,50,0);
+}
+body{
+    background-color: white;
+}
+#headingone{
+    color : red;
+}
+div{
+    color : blue;
+    background-color: orangered;
+}
+
+h1{
+    color: red;
+}
+h2{
+    color: red;
+}
+h3{
+    color: red;
+}
+button{
+    background-color : green;
+}
+box{
+    color : yellow;
+}
+h3{
+    text-align: center;
+}
+p{
+  text-align: center;
+}
+#one{
+    text-align: center;
+    font-size: 25px;
+    line-height: 20px;
+}
+h4{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: capitalize;
+}
+/* outer div apply the same font size on inner div*/
+/* #outer{
+    font-size: 25px;
+}  */
+
+
+
+
+ /*LEVEL TWO STARTS 
+#div1{
+    
+    background-color: yellow;
+    text-align: left;
+    border-width: 1px;
+    border-style: solid;
+    margin-bottom: 50px;
+}
+h1{
+    color: black;
+    width:200px;
+    height:50px;
+    text-align: left;
+    padding-left: 100px;
+    /* padding is the area which are being in between the content or margin 
+
+}
+#div2{
+    
+    background-color: yellow;
+    text-align: left;
+    border-width: 1px;
+    border-style: solid;
+    margin-bottom: 50px;
+    
+}
+h2{
+    color: black;
+    width:200px;
+    height:50px;
+    text-align: left;
+    padding-left: 100px;
+}
+#div3{
+    background-color: green;
+    text-align: left;
+    border-width: 1px;
+    border-style: solid;
+    margin-bottom: 50px;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+    color:white;
+}
+#div4{
+    background-color: black;
+    height:50px;
+    margin-bottom: 50px;
+}
+#logo{
+    color:#f08804;
+    font-size: 25px;
+}
+a{
+    margin-right:230px;
+}
+
+alpha channel - for opacity rgba(0,0,0,0)
+#onee{
+    color: rgba(255,0,0,50);
+    background-color: black;
+}
+ */
+
+ .contentb{
+    height: 100px;
+    width: 100px;
+ }
+ *{
+    padding: 0px;
+    margin: 0px;
+    color:white;
+}
+#div4{
+    background-color: black;
+    height:50px;
+    margin-bottom: 50px;
+}
+#logo{
+    color:#f08804;
+    font-size: 25px;
+}
+a{
+    margin-right:230px;
+}
+footer{
+    text-align: center;
+    background-color: black;
+
+}
+
+/* LEVEL THREE STARTS */
